@@ -135,7 +135,7 @@ h2 {
     background-color: #ffffff;
     padding: 28px;
     border-radius: 20px;
-    margin-top: 24px auto ;
+    margin: 24px auto ;
     border: 2px solid #f8bbd0;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     align-self: center;
@@ -180,4 +180,21 @@ h2 {
 
 .form-alani button:hover {
     background-color: #673ab7;
+}
+.kart {
+    position: relative;
+}
+
+.kart .sil-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: auto;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 8px;
+    margin: 0;
+    border-radius: 999px;
+    font-size: 12px;
+    line-height: 1;
 }
