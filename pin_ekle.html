@@ -25,38 +25,43 @@
             <h1>Yeni Pin Ekle</h1>
         </section>
     <section class="form-alani">
-        <section class="pin-galerisi" id="eklenen-pinler"></section>  
-
-        <form id="pin-form" novidate>
+        
+        
+        <form id="pin-form" novalidate>
             <div class="alan">
                 <label for="baslik">Pin Başlığı</label>
                 <input type="text" id="baslik" placeholder="Örn: Tatlı Kedi">
             </div>
 
             <div class="alan">
-                <label for="pano-sec">Pano Seç</label>
-                <select id="pano-sec">
-                    <option value="genel">Genel</option>
-                    <option value="yeni">+ Yeni Pano</option>
-                </select>
+                <label for="pano-sec-buton">Pano Seç</label>
+                <div class="ozel-select" id="pano-ozel-select">
+
+    <input type="hidden" id="pano-sec" value="genel">  
+    <button type="button" class="ozel-select-buton" id="pano-sec-buton">
+        <span class="secili-metin">Genel</span>
+        <span class="ok-isareti">▾</span>
+    </button>
+    <ul class="ozel-select-liste" id="pano-sec-liste">
+        <li data-value="genel" class="secili">Genel</li>
+        <li data-value="yeni">+ Yeni Pano</li>
+    </ul>
+</div>
             </div>
             <div class="alan" id="yeni-pano-alani" style="display:none;">
                 <label for="pano">Yeni Pano Adı</label>
                 <input type="text" id="pano" placeholder="Yeni Pano Adı">
             </div>
             <div class="alan">
-                <label for="gorsel">Görsel Linki</label>
-                <input type="text" id="gorsel" placeholder="https://...">
+                <label for="gorsel-dosya">Görsel Seç</label>
+                <input type="file" id="gorsel-dosya" accept="image/*">
             </div>
-
+            
             <button type="submit">Pin Ekle</button>
         </form>
     </section>
+     <section class="pin-galerisi" id="eklenen-pinler"></section>
 </main>
-
-        
-
-            
         <script src="script.js"></script>
     </body>
     </html>

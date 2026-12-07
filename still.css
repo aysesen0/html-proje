@@ -26,9 +26,9 @@ h2 {
     margin-bottom: 25px;
 }
 
-.baslik_kapsul{
+.baslik-kapsul{
     display:inline-block;
-    background-color: #fce4ec;
+    background-color: #ffffff;
     padding: 10px 24px;
     border-radius: 50px;
     border:1px solid #f8bbd0;
@@ -36,7 +36,7 @@ h2 {
     box-shadow:0 4px 10px rgba(0,0,0,0.03);
 }
 
-.baslik_kapsul h1{
+.baslik-kapsul h1{
     font-size: 1.5rem;
     font-weight: 600;
     color: #7909db;
@@ -108,7 +108,8 @@ h2 {
 
 
 .pin-galerisi {
-    display: grid;   
+    display: grid;  
+    width: 100%; 
     grid-template-columns:repeat(auto-fill,minmax(250px,1fr));        
     gap: 20px;             
 }
@@ -125,10 +126,21 @@ h2 {
 
 
 .kart img {
-    width: 100%; 
-    border-radius: 14px; 
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
 }
-
+.kart-pano {
+    align-self: flex-start;
+    background-color: #f3e5f5;
+    color: #5e35b1;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
 .form-alani {
     max-width: 350px;
     width: 100%;
@@ -150,7 +162,7 @@ h2 {
 
 .alan label {
     font-weight: bold;
-    color: #5e35b1;
+    color: #816be0;
     font-size: 14px;
 }
 .alan select,
@@ -166,27 +178,13 @@ h2 {
     border-color: #ce93d8;
 }
 
-.form-alani button {
-    width: 100%;
-    padding: 12px;
-    background-color: #7e57c2;
-    color: white;
-    border: none;
-    border-radius: 12px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
 
-.form-alani button:hover {
-    background-color: #673ab7;
-}
 .kart {
     position: relative;
 }
 
 .kart .sil-btn {
-    position: absolute;
+   position: absolute;
     top: 10px;
     right: 10px;
     width: auto;
@@ -195,6 +193,127 @@ h2 {
     padding: 0 8px;
     margin: 0;
     border-radius: 999px;
+    border: 1px solid #f8bbd0;
+    background-color: #ffffff;
+    color: #7014bb;
     font-size: 12px;
+    font-weight: bold;
     line-height: 1;
+    cursor: pointer;
+}
+.kart .sil-btn:hover {
+    background-color: #fce4ec;
+}
+.form-alani button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ec407a;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.form-alani button:hover {
+    background-color: #ce93d8    ; 
+}
+.ozel-select {
+    position: relative;
+    width: 100%;
+}
+
+.ozel-select-buton {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #f3e5f5;
+    border-radius: 12px;
+    font-size: 14px;
+    background-color: #ffffff;
+    color: #5e35b1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.ozel-select-buton:hover,
+.ozel-select-buton:focus {
+    border-color: #ce93d8;
+    outline: none;
+}
+
+.ozel-select-liste {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    list-style: none;
+    margin: 0;
+    padding: 6px;
+    background-color: #ffffff;
+    border: 2px solid #f3e5f5;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(112, 20, 187, 0.12);
+    z-index: 50;
+}
+
+.ozel-select.acik .ozel-select-liste {
+    display: block;
+}
+
+.ozel-select-liste li {
+    padding: 9px 12px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #5e35b1;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ozel-select-liste li:hover,
+.ozel-select-liste li:active,
+.ozel-select-liste li.secili:hover,
+.ozel-select-liste li.secili:active {
+    background-color: #f3e5f5; 
+    color: #7014bb;
+}
+#pano-sec-buton.ozel-select-buton {
+    background-color: #ffffff;
+    color: #5e35b1;
+    font-weight: 500;
+    border: 2px solid #f3e5f5;
+}
+.alan input[type="file"] {
+    padding: 8px;
+    background-color: #ffffff;
+    color: #5e35b1;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.alan input[type="file"]:hover {
+    border-color: #ce93d8;
+}
+
+.alan input[type="file"]::file-selector-button {
+    background-color: #ec407a;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 16px;
+    margin-right: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.alan input[type="file"]::file-selector-button:hover {
+    background-color: #ce93d8;
 }
